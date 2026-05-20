@@ -1,0 +1,156 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+nav {
+  padding: 15px 20px;
+  position: fixed;
+  top: 0;
+  background-color: white; /* Ensure it's not transparent when scrolling */
+  width: 100%;
+  border-bottom: 1px solid black; /* Add border to bottom */
+  box-sizing: border-box;
+}
+
+.employeeContainer{
+    display: flex;
+    height: 100vh;
+    
+}
+.navContainer{
+    background-color:white;
+    width:220px;
+    height:100vh;
+
+    padding-left: 25px;
+    padding-top: 10px;
+    margin-top: 85px;
+}
+.navItem{
+    width:200px;
+    height: 60px;
+    background: #00aef0;
+    color:white;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-left: 10px;
+    border-top-left-radius:30px ;
+    border-bottom-left-radius:30px ;
+
+}
+.iconCircle{
+    width: 42px;
+    height: 42px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.iconCircle img{
+    width:22px;
+    height: 22px;
+    object-fit: contain;
+}
+.employeeFormContainer{
+    background-color:#F3F6FA;
+    width: 100%;
+    margin-top: 85px;
+    padding: 20px;
+
+}
+.headDiv{
+    background-color: white;
+    padding: 10px;
+    
+}
+.form-box{
+    background: white;
+    border: 1px solid #ddd;
+    padding: 25px;
+}
+.form-box h2{
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+.form-row{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+.form-group{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+}
+.form-group label{
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.form-group input,.form-group select{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.upload-box{
+    width:100%;
+    height:50px;
+    border: 1px solid #d3d3d3;
+    padding-right: 20px;
+    border-radius: 4px;
+    background: white;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.sub-inputs{
+    display: flex;
+    gap:15px;
+    margin-top: 20px;
+}
+
+.postal-input{
+    margin-top: 10px;
+}
+
+.button-row{
+    display: flex;
+    gap:15px;
+    margin-top: 20px;
+}
+.create-button{
+    background: #00aef0;
+    color:white;
+    border:none;
+    padding: 12px 35px;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.cancel-button{
+    background: white;
+    border:1px solid #999;
+    padding: 12px 35px;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.headDiv{
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+#fileupload{
+    display: none;
+}
+.fileLabel{
+    cursor: pointer;
+    color:#555;
+    font-size: 15px;
+}

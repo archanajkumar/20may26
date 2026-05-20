@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <nav>
+            <img src="images/kv logo.png" alt="Logo" style="height: 50px;">
+    </nav>
+    <div class="employeeContainer">
+
+        <aside class="navContainer">
+            <div class="navItem">
+                <div class="iconCircle">
+                    <img src="images/Group 18536.png" alt="sidebar logo">
+                </div>
+                <span>Employee List</span>
+            </div>
+        </aside>
+
+
+        <div class="employeeFormContainer">
+            <div class="headDiv"><h2>Create Employee</h2></div>
+            <div class="form-box">
+                <form>
+                    <!--Row1-->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Employee Name</label>
+                            <input type="text" placeholder="Employee Name">
+                        </div>
+                        <div class="form-group">
+                            <label>Employee ID</label>
+                            <input type="text" placeholder="Employee ID">
+                        </div>
+                        <div class="form-group">
+                            <label>Joining Date</label>
+                            <input type="datetime" placeholder="Joining Date">
+                        </div>
+
+                    </div>
+                    <!--Row2-->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Role</label>
+                            <select>
+                                <option>Choose Role</option>
+                                <option>Developer</option>
+                                <option>Manager</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Status</label>
+                            <select>
+                                <option>Status</option>
+                                <option>Active</option>
+                                <option>Inactive</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Experience</label>
+                            <input type="text" placeholder="Experience">
+                        </div>
+
+                    </div>
+                    <!--Row3-->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Address</label>
+                            <input type="text" placeholder="Address">
+
+                            <div class="sub-inputs">
+                                <input type="text" placeholder="City">
+                                <input type="text" placeholder="Country">
+                            </div>
+
+                            <input type="text" class="postal-input" placeholder="Postal Code">
+
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Upload ID proof</label>
+                            <div class="upload-box">
+                                <img src="images/Vector.png" alt="Pin">
+                                <label for="fileupload" class="fileLabel">
+                                    Attach File
+                                </label>
+                                <input type="file" id="fileupload">
+                            </div>
+                        </div>
+
+                    </div>
+                    <!--Button-->
+                    <div class="button-row">
+                        <button class="create-button">Create</button>
+                        <button class="cancel-button">Cancel</button>
+
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
